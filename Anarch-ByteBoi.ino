@@ -136,7 +136,7 @@ cbf(BTN_DOWN,2)
 cbf(BTN_LEFT,3)
 cbf(BTN_A,4)
 cbf(BTN_B,5)
-cbf(BTN_C,6)
+// cbf(BTN_C,6)
 #undef cbf
 
 void setup()
@@ -176,9 +176,12 @@ void setup()
 	cb(BTN_RIGHT)
 	cb(BTN_A)
 	cb(BTN_B)
-	cb(BTN_C)
+	// cb(BTN_C)
 
 #undef cb
+
+	ByteBoi.bindMenu();
+
 
 	game = new Anarch(display);
 	game->unpack();
@@ -190,4 +193,5 @@ void loop()
 {
 	LoopManager::loop();
 }
+
 
